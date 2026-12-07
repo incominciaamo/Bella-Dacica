@@ -1,7 +1,7 @@
 // Generato dalla build (tools/pwa.ts): non modificare.
 const PREFISSO = 'bella-dacica:' + self.registration.scope + ':';
-const CACHE = PREFISSO + 'cd8ce0903d87';
-const FILE = ["./","assets/Cinzel-Dzu6Mfm8.ttf","assets/EBGaramond-BZHnynmT.ttf","assets/EBGaramond-Italic-C2_346tT.ttf","assets/PLOTINA-B6LaQyYX.jpg","assets/TRAIANVS-C_T6QYa3.jpg","assets/index-BqAtjO5j.js","assets/index-D-AzRnDg.css","icone/icona-180.png","icone/icona-192.png","icone/icona-512.png","icone/icona.svg","index.html","manifest.webmanifest"];
+const CACHE = PREFISSO + '4f6220b57a64';
+const FILE = ["./","assets/Cinzel-Dzu6Mfm8.ttf","assets/EBGaramond-BZHnynmT.ttf","assets/EBGaramond-Italic-C2_346tT.ttf","assets/PLOTINA-B6LaQyYX.jpg","assets/TRAIANVS-C_T6QYa3.jpg","assets/gioco-Bdyx3G5P.js","assets/stile-B-2oH6Hb.js","assets/stile-Df7LSNU-.css","icone/icona-180.png","icone/icona-192.png","icone/icona-512.png","icone/icona.svg","index.html","manifest.webmanifest"];
 
 self.addEventListener('install', (e) => {
   e.waitUntil(caches.open(CACHE)
@@ -19,7 +19,7 @@ const inCache = (richiesta) => caches.open(CACHE).then((c) => c.match(richiesta,
 
 self.addEventListener('fetch', (e) => {
   const r = e.request;
-  if (r.method !== 'GET' || !r.url.startsWith(self.registration.scope)) return;
+  if (r.method !== 'GET' || !r.url.startsWith(self.registration.scope) || r.url.startsWith(self.registration.scope + 'compagno/')) return;
   // La pagina si chiede prima alla rete (così arrivano gli aggiornamenti); senza rete si usa la copia.
   if (r.mode === 'navigate') {
     e.respondWith(fetch(r).then((x) => (x.ok ? x : inCache('./').then((y) => y || x)))
