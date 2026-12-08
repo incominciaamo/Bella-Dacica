@@ -1,7 +1,7 @@
 // Generato dalla build (tools/pwa.ts): non modificare.
 const PREFISSO = 'bella-dacica:' + self.registration.scope + ':';
-const CACHE = PREFISSO + '4f6220b57a64';
-const FILE = ["./","assets/Cinzel-Dzu6Mfm8.ttf","assets/EBGaramond-BZHnynmT.ttf","assets/EBGaramond-Italic-C2_346tT.ttf","assets/PLOTINA-B6LaQyYX.jpg","assets/TRAIANVS-C_T6QYa3.jpg","assets/gioco-Bdyx3G5P.js","assets/stile-B-2oH6Hb.js","assets/stile-Df7LSNU-.css","icone/icona-180.png","icone/icona-192.png","icone/icona-512.png","icone/icona.svg","index.html","manifest.webmanifest"];
+const CACHE = PREFISSO + '6d47343f35da';
+const FILE = ["./","assets/Cinzel-Dzu6Mfm8.ttf","assets/EBGaramond-BZHnynmT.ttf","assets/EBGaramond-Italic-C2_346tT.ttf","assets/PLOTINA-B6LaQyYX.jpg","assets/TRAIANVS-C_T6QYa3.jpg","assets/gioco-RAldvgrx.js","assets/stile-CWzopXln.css","assets/stile-DxYSt4QR.js","icone/icona-180.png","icone/icona-192.png","icone/icona-512.png","icone/icona.svg","index.html","manifest.webmanifest"];
 
 self.addEventListener('install', (e) => {
   e.waitUntil(caches.open(CACHE)

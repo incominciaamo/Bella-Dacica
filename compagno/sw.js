@@ -1,7 +1,7 @@
 // Generato dalla build (tools/pwa.ts): non modificare.
 const PREFISSO = 'bella-dacica-tabula:' + self.registration.scope + ':';
-const CACHE = PREFISSO + '23a3dd76322b';
-const FILE = ["./","../assets/Cinzel-Dzu6Mfm8.ttf","../assets/EBGaramond-BZHnynmT.ttf","../assets/EBGaramond-Italic-C2_346tT.ttf","../assets/compagno-B0dGyjhk.js","../assets/compagno-zW7oUjLl.css","../assets/stile-B-2oH6Hb.js","../assets/stile-Df7LSNU-.css","manifest.webmanifest","../icone/icona-180.png","../icone/icona-192.png","../icone/icona-512.png","../icone/icona.svg"];
+const CACHE = PREFISSO + '54e5aa60ae3f';
+const FILE = ["./","../assets/Cinzel-Dzu6Mfm8.ttf","../assets/EBGaramond-BZHnynmT.ttf","../assets/EBGaramond-Italic-C2_346tT.ttf","../assets/compagno-CWuRrw5f.js","../assets/compagno-CnCF3MQq.css","../assets/stile-CWzopXln.css","../assets/stile-DxYSt4QR.js","manifest.webmanifest","../icone/icona-180.png","../icone/icona-192.png","../icone/icona-512.png","../icone/icona.svg"];
 
 self.addEventListener('install', (e) => {
   e.waitUntil(caches.open(CACHE)
