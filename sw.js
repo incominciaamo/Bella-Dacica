@@ -1,7 +1,7 @@
 // Generato dalla build (tools/pwa.ts): non modificare.
 const PREFISSO = 'bella-dacica:' + self.registration.scope + ':';
-const CACHE = PREFISSO + '3da3d4bcbb57';
-const FILE = ["./","assets/Cinzel-Dzu6Mfm8.ttf","assets/EBGaramond-BZHnynmT.ttf","assets/EBGaramond-Italic-C2_346tT.ttf","assets/PLOTINA-B6LaQyYX.jpg","assets/TRAIANVS-C_T6QYa3.jpg","assets/gioco-lgP6pMhu.js","assets/home-BKTEyUUa.jpg","assets/stile-CK7GDSKP.css","assets/stile-CYL1L7sy.js","icone/icona-180.png","icone/icona-192.png","icone/icona-512.png","icone/icona.svg","index.html","manifest.webmanifest"];
+const CACHE = PREFISSO + '32eac08f2e3d';
+const FILE = ["./","assets/Cinzel-Dzu6Mfm8.ttf","assets/EBGaramond-BZHnynmT.ttf","assets/EBGaramond-Italic-C2_346tT.ttf","assets/PLOTINA-B6LaQyYX.jpg","assets/TRAIANVS-C_T6QYa3.jpg","assets/cornice-CekSysr7.css","assets/cornice-CifVwjtF.js","assets/gioco-BQOO-Ygc.js","assets/gioco-BzMx1yXp.css","assets/home-BKTEyUUa.jpg","icone/icona-180.png","icone/icona-192.png","icone/icona-512.png","icone/icona.svg","index.html","manifest.webmanifest"];
 
 self.addEventListener('install', (e) => {
   e.waitUntil(caches.open(CACHE)
