@@ -64,7 +64,7 @@ Error generating stack: `+e.message+`
 \r
 ## Il gioco\r
 \r
-BELLA DACICA non chiede account, email o nomi e non usa cookie, statistiche o pubblicità. Partite, ordini del mese non ancora spediti e impostazioni restano nella memoria del tuo browser.\r
+BELLA DACICA non chiede account, email o nomi e non usa cookie, statistiche o pubblicità. Partite, ordini del mese non ancora spediti, impostazioni e titoli conquistati restano nella memoria del tuo browser.\r
 \r
 Il gioco contatta un server solo se accendi la **Tabula sul telefono** (OPZIONI) o la **copia online** dei salvataggi (SALVATAGGI). Sono spente finché non le accendi.\r
 \r
