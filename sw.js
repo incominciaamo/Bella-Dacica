@@ -1,7 +1,7 @@
 // Generato dalla build (tools/pwa.ts): non modificare.
 const PREFISSO = 'bella-dacica:' + self.registration.scope + ':';
-const CACHE = PREFISSO + '2e3df7c6b599';
-const FILE = ["./","assets/Cinzel-Dzu6Mfm8.ttf","assets/EBGaramond-BZHnynmT.ttf","assets/EBGaramond-Italic-C2_346tT.ttf","assets/PLOTINA-B6LaQyYX.jpg","assets/TRAIANVS-C_T6QYa3.jpg","assets/cornice-5o1GCRPG.js","assets/cornice-DDJwABsb.css","assets/gioco-BJAPjR03.js","assets/gioco-DZ2N29T9.css","assets/home-BKTEyUUa.jpg","assets/operaio-C6-SJ5Sx.js","assets/rilievo_impero-0jxLqM9_.webp","assets/rilievo_teatro-Bp4iMnPd.webp","icone/icona-180.png","icone/icona-192.png","icone/icona-512.png","icone/icona.svg","index.html","manifest.webmanifest"];
+const CACHE = PREFISSO + 'ee0b91075ba5';
+const FILE = ["./","assets/Cinzel-Dzu6Mfm8.ttf","assets/EBGaramond-BZHnynmT.ttf","assets/EBGaramond-Italic-C2_346tT.ttf","assets/PLOTINA-B6LaQyYX.jpg","assets/TRAIANVS-C_T6QYa3.jpg","assets/cornice-DLdVn_JT.js","assets/cornice-_0h9qZQb.css","assets/gioco-D69998gF.js","assets/gioco-DZ2N29T9.css","assets/home-BKTEyUUa.jpg","assets/operaio-C6-SJ5Sx.js","assets/rilievo_impero-0jxLqM9_.webp","assets/rilievo_teatro-Bp4iMnPd.webp","icone/icona-180.png","icone/icona-192.png","icone/icona-512.png","icone/icona.svg","index.html","manifest.webmanifest"];
 
 self.addEventListener('install', (e) => {
   e.waitUntil(caches.open(CACHE)
